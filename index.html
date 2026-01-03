@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Jogo Multiverso Futurista</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="game-header">
+    <div class="logo-area">
+      <img src="imagens/logo.webp.webp" alt="Hightech Tecnologias" class="top-logo">
+    </div>
+    
+    <div id="instructions-box">
+      <strong>Instruções:</strong>
+      Clique em <em>"Start"</em> para iniciar.<br>
+      Colete produtos em 30s.<br>
+      <strong>🎉 Cupons nos Níveis 3, 5 e 10!</strong>
+    </div>
+  </header>
+
+  <div id="game-container">
+    <div class="planet planet1"></div>
+    <div class="planet planet2"></div>
+    <div class="planet planet3"></div>
+    <div class="planet planet4"></div>
+
+    <div id="bubbles-container"></div>
+
+    <span id="level-info" class="game-info">Nível: <span id="level">1</span></span>
+    <span id="products-info" class="game-info">Produtos: <span id="products">0</span></span>
+    <span id="goal-info" class="game-info">Meta: <span id="goal">10</span></span>
+
+    <div id="timer">Tempo: 30s</div>
+    
+    <div id="discount-msg"></div>
+
+    <div id="levelup-msg">
+      <p>🚀 Nível Concluído!</p>
+      <div id="coupon-buttons">
+        <button id="visitSiteCouponBtn" class="game-button">Ir para o Site</button>
+        <button id="continuePlayingBtn" class="game-button">Continuar</button>
+      </div>
+    </div>
+
+    <div id="game-over" style="display:none;">
+      <div id="game-over-msg"></div>
+      <div id="game-over-buttons">
+        <button id="playAgainBtn" class="game-button">Tentar De Novo</button>
+        <button id="visitSiteBtn" class="game-button">Ir para o Site</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls-area">
+    <button id="startBtn" class="game-button start-button-highlight">Start</button>
+    <button id="addProductBtn" style="display:none;" class="game-button">Adicionar Produto</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
